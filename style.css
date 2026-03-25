@@ -1,9 +1,88 @@
+:root{
+    --pri: #F8F4E1;
+    --sec: #381c0a;
+    --tri1: #FEBA17;
+    --tri2: #74512D;
+}
+
+@font-face {
+    font-family: light;
+    src: url(./fonts/AeonikTRIAL-Light.otf);
+}
+
+@font-face {
+    font-family: normal;
+    src: url(./fonts/AeonikTRIAL-Regular.otf);
+}
+
+@font-face {
+    font-family: bold;
+    src: url(./fonts/AeonikTRIAL-Bold.otf);
+}
+
 *{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: normal;
+    color: var(--pri);
 }
 html , body{
     height: 100%;
     width: 100%;
+}
+
+
+#main{
+    height: 100%;
+    width: 100%;
+    background-color: #111;
+}
+
+section.allElems{
+    height: 100%;
+    width: 100%;
+    padding: 40px;
+    background-color: var(--sec);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.elem{
+    height: 350px;
+    flex: 1;
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+    background-color: var(--tri1);
+    transition: all ease 0.2s;
+    cursor: pointer;
+}
+
+.elem img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.elem h2{
+    position: absolute;
+    font-size: 30px;
+    font-weight: 550;
+    bottom: 4%;
+    right: 5%;
+}
+
+.elem:active{
+    scale: 0.97;
+}
+
+.fullElem{
+    height: 100%;
+    width: 100%;
+    padding: 40px;
+    display: none;
+    background-color: var(--sec);
 }
